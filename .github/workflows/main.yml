@@ -53,7 +53,9 @@ jobs:
           test -s github-contribution-grid-snake-dark.svg
           grep -q '<svg' github-contribution-grid-snake.svg
           grep -q '<svg' github-contribution-grid-snake-dark.svg
-          git add -- github-contribution-grid-snake.svg github-contribution-grid-snake-dark.svg
+          cp github-contribution-grid-snake.svg github-growing-snake.svg
+          cp github-contribution-grid-snake-dark.svg github-growing-snake-dark.svg
+          git add -- github-contribution-grid-snake.svg github-contribution-grid-snake-dark.svg github-growing-snake.svg github-growing-snake-dark.svg
           if git diff --cached --quiet; then
             echo "No changes to publish."
             exit 0
