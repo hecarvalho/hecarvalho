@@ -2,33 +2,56 @@
 
 # Henrique Carvalho
 
-### Desenvolvimento web, automação e interfaces visuais
-Estudante de Educação Física pela UEMG, conectando tecnologia, organização de processos e análise esportiva.
+**Desenvolvimento web · Automação · Produtos digitais**
+
+Estudante de Educação Física na UEMG e analista tático e de desempenho em formação.
+
+<div>
+  <a href="mailto:hecarvalho01@gmail.com">
+    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
+  </a>
+  <a href="https://www.linkedin.com/in/henriquecarvalho11/">
+    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+</div>
 
 </div>
 
 ---
 
-<img align="center" width="512" src="https://media.tenor.com/RkbwKLT5xkwAAAAC/black-clover-yami.gif" alt="Yami, de Black Clover" />
-
 ## Sobre mim
 
-Olá, me chamo **Henrique Carvalho**.
+Desenvolvo aplicações para resolver problemas do dia a dia, organizar informações e transformar processos manuais em ferramentas digitais. Me interesso especialmente pela combinação entre tecnologia, design de interfaces e análise esportiva.
 
-Sou estudante de Educação Física pela UEMG e analista tático e de desempenho em formação. Na programação, venho criando aplicações para resolver necessidades do dia a dia, organizar informações e transformar processos manuais em ferramentas mais simples de usar.
+Meus projetos incluem sistemas de gestão, ferramentas de automação, aplicações de dados, interfaces interativas e protótipos 3D. Tenho aprofundado meus conhecimentos em arquitetura de software, integração de APIs, autenticação, bancos de dados e testes, com foco em aplicações fáceis de usar e manter.
 
-Meus trabalhos atuais passam por **sistemas de gestão, landing pages, editores visuais, automação com Python e processamento de dados geográficos**. Continuo desenvolvendo projetos ligados ao esporte e à apresentação visual de informações.
+## Portfólio
 
-## No que estou trabalhando
+### [ADQL UI · Além das Quatro Linhas](https://github.com/hecarvalho/adql-ui)
 
-- **Aplicações de gestão:** interfaces e regras para acompanhar produção, estoque, prazos, clientes e rotinas financeiras.
-- **Landing pages e identidade visual:** páginas responsivas, animações e ferramentas para planejar layouts e conteúdo.
-- **Automação e documentos:** leitura, validação e conversão de PDFs e planilhas, com exportação de dados estruturados.
-- **Mapas e dados geográficos:** processamento de coordenadas, recorte de redes e geração de arquivos KML/KMZ.
-- **Ferramentas de prospecção:** busca de negócios locais, filtros, mapas e acompanhamento de contatos.
-- **Interfaces esportivas:** componentes, cards analíticos e recursos visuais para o Além das Quatro Linhas.
+Design system e componentes de interface para análise esportiva. O projeto reúne recursos visuais para apresentar informações de desempenho, comparar atletas e organizar materiais de análise.
 
-## Stack atual
+- Componentes HTML, CSS e JavaScript.
+- Cards estatísticos, radares de métricas e tabelas.
+- Ferramentas de composição visual e exportação em PNG e HTML.
+
+**[Acessar repositório público →](https://github.com/hecarvalho/adql-ui)**
+
+### Outros projetos em desenvolvimento
+
+| Área | O que estou desenvolvendo |
+| :--- | :--- |
+| **Gestão operacional** | Sistemas para acompanhamento de produção, estoque, prazos, clientes e rotinas financeiras. |
+| **Finanças e dashboards** | Aplicações web e mobile com visualização de receitas, despesas, orçamento e movimentações. |
+| **Automação de documentos** | Ferramentas em Python para conversão de PDFs e planilhas, validação de dados e exportação estruturada. |
+| **Mapas e geoprocessamento** | Aplicações para análise de coordenadas, recorte de redes geográficas e tratamento de arquivos KML/KMZ. |
+| **Landing pages e design** | Interfaces responsivas, animações, identidade visual e ferramentas para planejar experiências digitais. |
+| **Prospecção** | Busca geográfica de negócios, filtros, organização de contatos e acompanhamento de oportunidades. |
+| **Modelagem 3D** | Protótipos de visualização, seleção e comparação de malhas tridimensionais. |
+
+*Os projetos com repositórios privados são descritos por área, sem disponibilizar código, dados ou informações internas.*
+
+## Tecnologias e ferramentas
 
 <div>
   <img align="center" alt="JavaScript" title="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
@@ -49,44 +72,22 @@ Meus trabalhos atuais passam por **sistemas de gestão, landing pages, editores 
 
 <br>
 
-**Interfaces:** HTML, CSS, JavaScript, TypeScript, React, Next.js e Tailwind CSS.  
-**APIs e automação:** Node.js e Python.  
-**Dados:** SQL, Cloudflare D1, Drizzle ORM e Supabase.  
-**Animação:** GSAP e Remotion.  
-**Desenvolvimento e publicação:** Git, GitHub, Cloudflare Workers e Vercel.
+| Frente | Tecnologias |
+| :--- | :--- |
+| **Web e interfaces** | HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS |
+| **Mobile** | React Native, Expo |
+| **Backend e automação** | Node.js, Python |
+| **Dados** | SQL, SQLite, Supabase, Cloudflare D1, Drizzle ORM |
+| **Design e animação** | GSAP, Remotion |
+| **Versionamento e deploy** | Git, GitHub, GitHub Actions, Vercel, Cloudflare Workers |
 
-Uso essas tecnologias conforme a necessidade de cada projeto, aprofundando os estudos durante o desenvolvimento.
+Uso essas tecnologias de acordo com as necessidades de cada projeto e continuo estudando durante o desenvolvimento.
 
----
+## Formação e interesses
 
-## Projeto público em destaque
-
-### [ADQL UI — Além das Quatro Linhas](https://github.com/hecarvalho/adql-ui)
-
-Design system e editor visual para criação de cards e materiais de análise esportiva.
-
-- Componentes em HTML, CSS e JavaScript.
-- Cards de comparação estatística e radar de métricas.
-- Construtor de tabelas e capas editoriais.
-- Exportação em PNG e HTML.
-
-Outros trabalhos estão em repositórios privados; as principais frentes estão descritas acima.
-
-## Aprendizado atual
-
-Estou aprofundando meus estudos em arquitetura de aplicações, integração entre interface e API, autenticação, permissões e persistência de dados. Também venho incorporando testes e validações aos projetos, com atenção à clareza da interface e à confiabilidade das informações.
-
-## Contato
-
-<div>
-  <a href="mailto:hecarvalho01@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
-  </a>
-  <a href="https://www.linkedin.com/in/henriquecarvalho11/">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</div>
-
+- **Educação Física — UEMG:** formação em andamento e interesse em análise tática, desempenho esportivo e aplicação da tecnologia ao esporte.
+- **Desenvolvimento de software:** construção de aplicações, integração de dados, automação e prototipagem de interfaces.
+- **Design digital:** organização da informação, sistemas visuais e experiência do usuário.
 
 ## Contribuições
 
@@ -100,6 +101,8 @@ Estou aprofundando meus estudos em arquitetura de aplicações, integração ent
 
 <div align="center">
 
-### Em construção constante.
+<img width="360" src="https://media.tenor.com/RkbwKLT5xkwAAAAC/black-clover-yami.gif" alt="Yami, de Black Clover" />
+
+**Em construção constante.**
 
 </div>
