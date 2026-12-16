@@ -37,20 +37,6 @@ Design system e componentes de interface para análise esportiva. O projeto reú
 
 **[Acessar repositório público →](https://github.com/hecarvalho/adql-ui)**
 
-### Outros projetos em desenvolvimento
-
-| Área | O que estou desenvolvendo |
-| :--- | :--- |
-| **Gestão operacional** | Sistemas para acompanhamento de produção, estoque, prazos, clientes e rotinas financeiras. |
-| **Finanças e dashboards** | Aplicações web e mobile com visualização de receitas, despesas, orçamento e movimentações. |
-| **Automação de documentos** | Ferramentas em Python para conversão de PDFs e planilhas, validação de dados e exportação estruturada. |
-| **Mapas e geoprocessamento** | Aplicações para análise de coordenadas, recorte de redes geográficas e tratamento de arquivos KML/KMZ. |
-| **Landing pages e design** | Interfaces responsivas, animações, identidade visual e ferramentas para planejar experiências digitais. |
-| **Prospecção** | Busca geográfica de negócios, filtros, organização de contatos e acompanhamento de oportunidades. |
-| **Modelagem 3D** | Protótipos de visualização, seleção e comparação de malhas tridimensionais. |
-
-*Os projetos com repositórios privados são descritos por área, sem disponibilizar código, dados ou informações internas.*
-
 ## Tecnologias e ferramentas
 
 <div>
