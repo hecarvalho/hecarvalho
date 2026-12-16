@@ -87,6 +87,15 @@ Estou aprofundando meus estudos em arquitetura de aplicações, integração ent
   </a>
 </div>
 
+
+## Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hecarvalho/hecarvalho/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hecarvalho/hecarvalho/output/github-contribution-grid-snake.svg">
+  <img alt="Animação das contribuições do GitHub" src="https://raw.githubusercontent.com/hecarvalho/hecarvalho/output/github-contribution-grid-snake.svg">
+</picture>
+
 ---
 
 <div align="center">
